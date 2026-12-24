@@ -1,21 +1,6 @@
+# This site has moved to https://utkarshanand140.github.io
+# It now only sends visitors on: the rules are in redirect/_redirects.
+# The old content is still in this repo. To bring the old site back, revert the commit that added this file's contents.
 [build]
-  command = "hugo --gc --minify -b $URL"
-  publish = "public"
-
-[build.environment]
-  HUGO_VERSION = "0.119.0"
-  HUGO_ENABLEGITINFO = "true"
-
-[context.production.environment]
-  HUGO_ENV = "production"
-
-[context.deploy-preview]
-  command = "hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL"
-
-[context.branch-deploy]
-  command = "hugo --gc --minify -b $DEPLOY_PRIME_URL"
-
-[[plugins]]
-  package = "netlify-plugin-hugo-cache-resources"
-  [plugins.inputs]
-    debug = true
+  command = "echo 'Redirects only, nothing to build'"
+  publish = "redirect"
