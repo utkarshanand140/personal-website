@@ -147,6 +147,15 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: Robot Software Integration Intern
+          company: Synapticon GmbH
+          company_url: 'https://www.synapticon.com/en'
+          company_logo: org-synapticon
+          location: Schönaich, Germany
+          date_start: '2026-11-01'
+          date_end: 'Present'
+          description: Working on software integration within Positron AI Safety team, focusing on reliable and safe robot operation.
+
         - title: Associate Electrical Systems Engineer
           company: Strider Robotics, ARTPARK (IISc)
           company_url: 'https://www.strider-robotics.in/'
