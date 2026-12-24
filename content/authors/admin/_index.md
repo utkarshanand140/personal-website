@@ -22,7 +22,7 @@ role: Robot Software Integration Intern
 # Organizations/Affiliations to show in About widget
 organizations:
   - name: Synapticon GmbH
-    url: www.synapticon.com
+    url: https://www.synapticon.com
 
 # Short bio (displayed in user profile at end of posts)
 bio: Focused on Safe, Reliable & Autonomous Robotic Systems

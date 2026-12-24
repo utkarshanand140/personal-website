@@ -153,7 +153,7 @@ sections:
           company_logo: org-synapticon
           location: Schönaich, Germany
           date_start: '2026-11-01'
-          date_end: 'Present'
+          date_end: ''
           description: Working on software integration within Positron AI Safety team, focusing on reliable and safe robot operation.
 
         - title: Associate Electrical Systems Engineer
