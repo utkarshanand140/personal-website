@@ -17,21 +17,21 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Robotics Graduate Student
+role: Robot Software Integration Intern
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: RWTH Aachen University
-    url: https://www.rwth-aachen.de/
+  - name: Synapticon GmbH
+    url: www.synapticon.com
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include robotics, AI and rocketry.
+bio: Focused on Safe, Reliable & Autonomous Robotic Systems
 
 # Interests to show in About widget
 interests:
   - Robust autonomous robotic systems
   - Legged robotics in unstructured environments
-  - Energy aware and safety critical robotics architectures. 
+  - Functional Safety for Autonomous Systems 
 
 # Education to show in About widget
 education:
@@ -125,14 +125,13 @@ social:
 highlight_name: true
 ---
 
-I am a robotics graduate student at RWTH Aachen University with hands-on experience in real-world robotic systems, including quadruped platforms and embedded architectures. My work lies at the intersection of perception, control, and system-level integration, with recent focus on LiDAR and stereo vision-based perception pipelines using ROS2 and 3D point cloud data.
+I am a robotics graduate student at RWTH Aachen University, interested in building robotic systems that can operate safely and reliably in the real world. I am currently working on [Positron Safety AI](https://www.synapticon.com/en/products/positron-safety-ai) at [Synapticon GmbH](https://www.synapticon.com/en).  
 
-I am particularly interested in building robust autonomous systems that can operate reliably in unstructured and challenging environments, including applications in legged robotics and extreme-condition deployments.
+My interests have increasingly shifted toward **functional safety, safe robotics, and dependable autonomous systems** — particularly the challenges involved in designing robots that remain predictable and safe when perception, software, hardware, or the environment do not behave as expected.
 
-# Research Vision
-My long-term goal is to contribute to the development of autonomous robotic systems that perform reliably beyond controlled laboratory settings. I am especially interested in the integration of perception, control, and estimation within real-world constraints, where sensing uncertainty, environmental variability, and system limitations play a critical role.
+Through my academic work and industry experience, I have worked across robotics software, embedded systems, perception, control, and system integration. I enjoy working at the interfaces between these areas, where decisions made at the system level determine how a robot behaves in the real world.
 
-I aim to work on robotics systems that bridge the gap between theoretical methods and deployment-ready solutions, with a focus on robustness, reliability, and adaptability in complex environments.
+I am particularly interested in the safety and reliability of autonomous and intelligent robotic systems, including safety architectures, fault handling, uncertainty, verification, and the interaction between learning-based components and safety-critical systems.
 
 If you are interested to inlcude me onto your projects, please contact me on my [email](mailto:utkarshanand221@gmail.com).
 
